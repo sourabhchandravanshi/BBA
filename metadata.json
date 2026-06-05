@@ -1,0 +1,6 @@
+{
+  "name": "Boston Blockchain Association",
+  "description": "Advancing blockchain technology through education, collaboration, advocacy, and community-driven innovation in Boston and New England.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

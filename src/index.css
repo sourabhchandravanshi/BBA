@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-brand-offwhite: #f7f9fa;
+  --color-brand-green: #3bdf85;
+  --color-brand-green-hover: #21ca6d;
+  --color-brand-orange: #ff9100;
+  --color-brand-orange-hover: #e07f00;
+  --color-brand-charcoal: #111827;
+  --color-brand-gold: #ff9100;
+  --color-brand-gold-hover: #e07f00;
+  
+  --animate-marquee: marquee 35s linear infinite;
+  
+  @keyframes marquee {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* offset for navbar */
+}
+
+/* Custom gorgeous scrollbar styled using the twin brand colors */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #3bdf85 0%, #ff9100 100%);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #21ca6d 0%, #e07f00 100%);
+}
+
+.brand-gradient-text {
+  color: var(--color-brand-green);
+}
+
+.brand-gradient-bg {
+  background: var(--color-brand-green);
+}
+
+.brand-gradient-border {
+  border-color: var(--color-brand-green);
+}
+
+.shadow-glow-green {
+  box-shadow: 0 0 24px rgba(59, 223, 133, 0.25);
+}
+
+.shadow-glow-orange {
+  box-shadow: 0 0 24px rgba(255, 145, 0, 0.25);
+}
+
+/* Glassmorphism custom blur filter helper if needed */
+.glassmorphism {
+  background: rgba(253, 254, 255, 0.75);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+

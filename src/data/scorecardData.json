@@ -1,0 +1,384 @@
+{
+  "federal": [],
+  "state": [
+    {
+      "name": "Jake Auchincloss",
+      "title": "Congressman",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726079711/leg-scorecard/jake-auchincloss_c2eh7x.jpg",
+      "link": "https://auchincloss.house.gov/about",
+      "twitter": "",
+      "district": "4th",
+      "party": "Democrat",
+      "phone": "(617) 332-3333",
+      "analysis": "Auchincloss has been a longtime proponent of the blockchain industry, having made numerous statements going back to 2021 that were very supportive, on topics ranging from CBDCs to taxation and regulation.",
+      "committees": [
+        "Committee on Transportation and Infrastructure",
+        "Select Committee on Strategic Competition between the United States and China",
+        "YES: FIT 21",
+        "YES: SAB 121 House Joint Resolution",
+        "NO: CBDC Anti-Surveillance State Act"
+      ]
+    },
+    {
+      "name": "Katherine Clark",
+      "title": "Congresswoman  (Minority Whip)",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726079898/leg-scorecard/katherine-clark_umhqzv.jpg",
+      "link": "https://katherineclark.house.gov/biography",
+      "twitter": "",
+      "district": "5th",
+      "party": "Democrat",
+      "phone": "(617) 354-0292",
+      "analysis": "Although we appreciate her support of FIT 21, given her votes on the other two bills and a lack of any prior statements about blockchain, we believe she is likely supportive.",
+      "committees": [
+        "Highest ranking woman in congressional leadership",
+        "No current committee assignments",
+        "YES: FIT 21",
+        "NO: SAB 121 House Joint Resolution",
+        "NO: CBDC Anti-Surveillance State Act"
+      ]
+    },
+    {
+      "name": "Bill Keating",
+      "title": "Congressman",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726080561/leg-scorecard/bill-keating_efusd5.jpg",
+      "link": "https://keating.house.gov/",
+      "twitter": "",
+      "district": "9th",
+      "party": "Democrat",
+      "phone": "(202) 225-3111 (D.C. Office)",
+      "analysis": "Bill holds no committee or subcommittee assignments directly related to blockchain. We have no additional insights concerning his position on digital assets.",
+      "committees": [
+        "Foreign Affairs",
+        "Armed Services",
+        "NO: FIT 21",
+        "NO: SAB 121 House Joint Resolution",
+        "NO: CBDC Anti-Surveillance State Act"
+      ]
+    },
+    {
+      "name": "Stephen Lynch",
+      "title": "Congressman",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726085244/leg-scorecard/stephen-lynch_yvumxi.jpg",
+      "link": "https://lynch.house.gov/about",
+      "twitter": "",
+      "district": "4th",
+      "party": "Democrat",
+      "phone": "(617) 428-2000",
+      "analysis": "Despite his current rating and voting record, Lynch did introduce H.R. 5410: The ECASH Act, which stands for Electronic Currency and Secure Hardware. The purpose of this act is to direct the Secretary of the Treasury to develop and pilot digital dollar technologies that replicate the privacy-respecting features of physical cash. Although a digital dollar raises similar concerns to those of CBDCs, there is an emphasis on protecting privacy, which should allay the concerns of the government using a digital currency to surveil its citizens.",
+      "committees": [
+        "Financial Services: Ranking Member subcommittee on Digital Assets, Financial Technology, and Inclusion",
+        "Oversight and Accountability: Subcommittee on Cybersecurity, Information Technology, and Government Innovation",
+        "Select Subcommittee on the Weaponization of the Federal Government",
+        "Bi-partisan working group on Artificial Intelligence",
+        "NO: FIT 21",
+        "NO: SAB 121 House Joint Resolution",
+        "NO: CBDC Anti-Surveillance State Act"
+      ]
+    },
+    {
+      "name": "Jim McGovern",
+      "title": "Congressman",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726085319/leg-scorecard/jim-mcgovern_fk0agr.jpg",
+      "link": "https://mcgovern.house.gov/about/",
+      "twitter": "",
+      "district": "2nd",
+      "party": "Democrat",
+      "phone": "(202) 225-6101 (D.C. Office)",
+      "analysis": "Jim holds no committee or subcommittee assignments directly related to blockchain. Apart from the votes above, we have no additional insights concerning his position on digital assets.",
+      "committees": [
+        "Agriculture",
+        "Rules",
+        "NO: FIT 21",
+        "NO: SAB 121 House Joint Resolution",
+        "NO: CBDC Anti-Surveillance State Act"
+      ]
+    },
+    {
+      "name": "Seth Moulton",
+      "title": "Congressman",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726085390/leg-scorecard/seth-moulton_r3x5fr.jpg",
+      "link": "https://moulton.house.gov/about",
+      "twitter": "",
+      "district": "6th",
+      "party": "Democrat",
+      "phone": "(978) 531-1669",
+      "analysis": "Given China’s lead on many aspects of blockchain technology, Seth’s military background and support of digital assets will enhance the value he brings to committees focused on competition, defense, and cybersecurity. Contact Congressman Moulton on his website.",
+      "committees": [
+        "Armed Services: Subcommittee on Cyber, Innovation Technology, and Info Systems",
+        "Transportation and Infrastructure",
+        "Select Committee on Strategic Competition between the United States and China",
+        "YES: FIT 21",
+        "YES: SAB 121 House Joint Resolution",
+        "NO: CBDC Anti-Surveillance State Act"
+      ]
+    },
+    {
+      "name": "Richard Neal",
+      "title": "Congressman",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726085430/leg-scorecard/richard-neal_opyamk.jpg",
+      "link": "https://neal.house.gov/about",
+      "twitter": "",
+      "district": "1st",
+      "party": "Democrat",
+      "phone": "(202) 225-5601 (D.C. Office)",
+      "analysis": "Richie holds no committee or subcommittee assignments directly related to blockchain. Aside from the votes above, we have no additional insights concerning his position on digital assets.",
+      "committees": [
+        "Chair, Ways and Means",
+        "Joint Committee on Taxation",
+        "NO: FIT 21",
+        "NO: SAB 121 House Joint Resolution",
+        "NO: CBDC Anti-Surveillance State Act"
+      ]
+    },
+    {
+      "name": "Ayanna Pressley",
+      "title": "Congresswoman",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726085470/leg-scorecard/ayanna-pressley_lycbsl.jpg",
+      "link": "https://pressley.house.gov/about/",
+      "twitter": "",
+      "district": "7th",
+      "party": "Democrat",
+      "phone": "(617) 857-0040",
+      "analysis": "While she has not shown support for the blockchain industry to date, given that she serves on two relevant subcommittees and has expressed prior concerns about the Fed creating a CBDC, we believe she could become a strong advocate.",
+      "committees": [
+        "Financial Services: Subcommittee on Financial Services and Monetary Policy",
+        "Oversight and Accountability: Subcommittee on Cybersecurity, Info Technology, and Government Innovation",
+        "NO: FIT 21",
+        "NO: SAB 121 House Joint Resolution",
+        "NO: CBDC Anti-Surveillance State Act"
+      ]
+    },
+    {
+      "name": "Lori Trahan",
+      "title": "Congresswoman",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726088289/leg-scorecard/lori-trahan_d9qmhe.jpg",
+      "link": "https://trahan.house.gov/about/",
+      "twitter": "",
+      "district": "3rd",
+      "party": "Democrat",
+      "phone": "(978) 459-0101 (D.C. Office)",
+      "analysis": "Beyond the votes above, we have no additional insights concerning her position on digital assets. With a focus on climate and consumer protection, we hope that she would be willing to consider alternative positions in which blockchain technology is a proponent for both issues.",
+      "committees": [
+        "Energy and Commerce: Subcommittee on Innovation, Data, and Commerce",
+        "House Democratic Leadership, Senior Whip",
+        "NO: FIT 21",
+        "NO: SAB 121 House Joint Resolution",
+        "NO: CBDC Anti-Surveillance State Act"
+      ]
+    },
+    {
+      "name": "Ed Markey",
+      "title": "Senator",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726088336/leg-scorecard/ed-markey_qybqif.jpg",
+      "link": "https://www.markey.senate.gov/about",
+      "twitter": "",
+      "party": "Democrat",
+      "phone": "(617) 565-8519",
+      "analysis": "Senator Markey was originally interested in other potential benefits of blockchain technology. Also, he was not a co-sponsor on S-2669.",
+      "committees": [
+        "Commerce, Science, and Transportation",
+        "The Environment and Public Works",
+        "Health, Education, Labor, and Pensions",
+        "Small Business and Entrepreneurship",
+        "NO: SAB 121 House Joint Resolution",
+        "Sponsored – Crypto-Asset Environmental Transparency Act"
+      ]
+    },
+    {
+      "name": "Senator Elizabeth Warren",
+      "title": "Senator",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726088397/leg-scorecard/elizabeth-warren_hp2zce.png",
+      "link": "",
+      "twitter": "",
+      "party": "Democrat",
+      "phone": "(617) 563-3170",
+      "analysis": "Warren is widely considered to be one of the Senate members most opposed to the industry. Not only has she attacked the industry in a variety of forms, but she has also made misleading claims to support her views.",
+      "committees": [
+        "Banking, Housing, and Urban Affairs: Chair, Economic Policy",
+        "Banking, Housing, and Urban Affairs: Subcommittee on Financial Institutions and Consumer Protection",
+        "Banking, Housing, and Urban Affairs: Subcommittee on Securities, Insurance, and Investment",
+        "Finance",
+        "Special Committee on Aging",
+        "Armed Services",
+        "NO: SAB 121 House Joint Resolution",
+        "Sponsored – Digital Asset Anti-Money Laundering Act of 2023"
+      ]
+    },
+    {
+      "name": "Kate Lipper-Garabedian",
+      "title": "Representative",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726088451/leg-scorecard/kate-lipper-garabedian_mhqtnu.jpg",
+      "link": "https://malegislature.gov/Legislators/Profile/KLG1/Biography",
+      "twitter": "",
+      "district": "32nd Middlesex",
+      "party": "Democrat",
+      "phone": "(617) 722-2810",
+      "analysis": "By far the most prolific legislator and advocate for blockchain technology in the Massachusetts Legislature, Kate has been an active participant in many previous Boston Blockchain Association events. She has been a past participant in panels at Boston Fintech Week, and she helped to vet the Massachusetts Legislator’s Toolkit for Blockchain Technology.",
+      "committees": [
+        "Vice Chair, Joint Committee on Elder Affairs",
+        "House Committee on Ways and Means",
+        "Joint Committee on Financial Services",
+        "Joint Committee on Telecommunications, Utilities and Energy",
+        "Joint Committee on Ways and Means"
+      ],
+      "bills": [
+        "House Bill 126",
+        "House Bill 4922",
+        "House Bill 4513",
+        "House Bill 69",
+        "House Bill 70",
+        "House Bill 71",
+        "House Bill 1851"
+      ]
+    },
+    {
+      "name": "Bradley H. Jones",
+      "title": "Representative  (Minority Leader)",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726088511/leg-scorecard/bradley-h-jones_bsiccc.jpg",
+      "link": "https://malegislature.gov/Legislators/Profile/BHJ1/Biography",
+      "twitter": "",
+      "district": "20th Middlesex",
+      "party": "Republican",
+      "phone": "(617) 722-2100",
+      "analysis": "We believe bipartisan support is essential to create meaningful legislation, and it is good to see the Massachusetts Republican House Minority Leader providing blockchain support.",
+      "committees": [
+        "Ranking Minority, Joint Committee on Telecommunications, Utilities and Energy",
+        "Joint Committee on Election Laws"
+      ],
+      "bills": [
+        "House Bill 69",
+        "Senate Bill 29"
+      ]
+    },
+    {
+      "name": "Thomas M. Stanley",
+      "title": "Representative",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726088642/leg-scorecard/thomas-m-stanley_iiujwz.jpg",
+      "link": "https://malegislature.gov/Legislators/Profile/BHJ1/Biography",
+      "twitter": "",
+      "district": "9th Middlesex",
+      "party": "Democrat",
+      "phone": "(617) 722-2810",
+      "analysis": "As Thomas works closely with Kate on three important issues, we hope that he continues to build his blockchain knowledge and advocate for its implementation.",
+      "committees": [
+        "Chairperson, Joint Committee on Elder Affairs"
+      ],
+      "bills": [
+        "Co-Sponsor House Bill 69",
+        "House Bill 70",
+        "House Bill 71"
+      ]
+    },
+    {
+      "name": "Andres X. Vargas",
+      "title": "Representative",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726088692/leg-scorecard/andres-x-vargas_mpqayk.jpg",
+      "link": "https://malegislature.gov/Legislators/Profile/AXV1/Bills",
+      "twitter": "",
+      "district": "3rd Essex",
+      "party": "Democrat",
+      "phone": "(617) 722-2379",
+      "analysis": "Vargas was active in both the 191st and 192nd sessions, which should prove beneficial to his work with emerging technologies.",
+      "committees": [
+        "Vice Chair, Joint Committee on Economic Development and Emerging Technologies",
+        "House Committee on Ways and Means",
+        "Joint Committee on Education",
+        "Joint Committee on Public Health",
+        "Joint Committee on Ways and Means"
+      ],
+      "bills": [
+        "House Bill 3763",
+        "House Bill 4513"
+      ]
+    },
+    {
+      "name": "Tommy Vitolo",
+      "title": "Representative",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726088735/leg-scorecard/tommy-vitolo_dvlpdn.jpg",
+      "link": "https://malegislature.gov/Legislators/Profile/T_V1/Bills",
+      "twitter": "",
+      "district": "15th Norfolk",
+      "party": "Democrat",
+      "phone": "(617) 722-2220",
+      "analysis": "Not currently serving on any blockchain relevant committees.",
+      "committees": [
+        "Vice Chair, Joint Committee on Election Laws",
+        "House Committee on Steering, Policy and Scheduling",
+        "Joint Committee on Elder Affairs",
+        "Joint Committee on Tourism, Arts and Cultural Development"
+      ],
+      "bills": [
+        "Senate Bill 200"
+      ]
+    },
+    {
+      "name": "Cynthia Stone Creem",
+      "title": "Senator  (Majority Leader)",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726088838/leg-scorecard/cynthia-stone-creem_gtdsdd.jpg",
+      "link": "https://malegislature.gov/Legislators/Profile/CSC0/Biography",
+      "twitter": "",
+      "district": "Norfolk & Middlesex",
+      "party": "Democrat",
+      "phone": "(617) 722-1639",
+      "analysis": "Having the Senate Majority Leader as an early advocate for blockchain technology is of significant benefit. Let’s hope this support and interest continues.",
+      "committees": [
+        "Chairperson, Senate Committee on Global Warming and Climate Change",
+        "Vice Chair, Senate Committee on Ethics",
+        "Vice Chair, Senate Committee on Juvenile and Emerging Adult Justice",
+        "Senate Committee on Post Audit and Oversight",
+        "Joint Committee on Election Laws",
+        "Joint Committee on the Judiciary"
+      ],
+      "bills": [
+        "Senate Bill 200"
+      ]
+    },
+    {
+      "name": "Barry Finegold",
+      "title": "Senator",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726088802/leg-scorecard/barry-finegold_eosaoe.jpg",
+      "link": "https://malegislature.gov/Legislators/Profile/BRF0/Bills",
+      "twitter": "",
+      "district": "Second Essex and Middlesex",
+      "party": "Democrat",
+      "phone": "(617) 722 1612",
+      "analysis": "Having advocates for the same bill in both chambers increases the likelihood of a bill eventually passing. It would be great if Barry and Kate continue to collaborate in the future.",
+      "committees": [
+        "Chairperson, Joint Committee on Economic Development and Emerging Technologies",
+        "Vice Chair, Senate Committee on Intergovernmental Affairs",
+        "Senate Committee on Post Audit and Oversight",
+        "Senate Committee on the Census",
+        "Joint Committee on Advanced Information Technology, the Internet and Cybersecurity",
+        "Joint Committee on Telecommunications, Utilities and Energy"
+      ],
+      "bills": [
+        "Senate Bill 29"
+      ]
+    },
+    {
+      "name": "Susan L. Moran",
+      "title": "Senator",
+      "image": "https://res.cloudinary.com/dfwexsly7/image/upload/v1726088879/leg-scorecard/susan-l-moran_yamlvq.jpg",
+      "link": "https://malegislature.gov/Legislators/Profile/SLM0/Biography",
+      "twitter": "",
+      "district": "Plymouth and Barnstable",
+      "party": "Democrat",
+      "phone": "(617) 722-1330",
+      "analysis": "Representative Moran has been active on blockchain legislation for four years. This continuity is beneficial to the Emerging Technologies Committee.",
+      "committees": [
+        "Chairperson, Joint Committee on Revenue",
+        "Vice Chair, Joint Committee on Consumer Protection and Professional Licensure",
+        "Joint Committee on Cannabis Policy",
+        "Joint Committee on Economic Development and Emerging Technologies",
+        "Joint Committee on Financial Services",
+        "Joint Committee on Tourism, Arts and Cultural Development",
+        "Joint Committee on Transportation"
+      ],
+      "bills": [
+        "Senate Bill 29",
+        "House Bill 69",
+        "House Bill 4513"
+      ]
+    }
+  ]
+}
